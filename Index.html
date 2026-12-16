@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — GPS Area Measure</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --surface: #ffffff;
+      --text: #16221a;
+      --muted: #4b5c51;
+      --primary: #1b6b3a;
+      --primary-soft: #e6f3eb;
+      --border: #dce5df;
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1612;
+        --surface: #17211b;
+        --text: #e8f1eb;
+        --muted: #a6b7ad;
+        --primary: #4fd180;
+        --primary-soft: #1d3526;
+        --border: #2a3a30;
+      }
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 48px;
+    }
+
+    .container {
+      max-width: 840px;
+      margin: 0 auto;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      overflow: hidden;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    }
+
+    header {
+      background: linear-gradient(135deg, #15572f, #1b6b3a);
+      color: #ffffff;
+      padding: 32px 28px;
+    }
+
+    header h1 {
+      margin: 0 0 8px;
+      font-size: 1.85rem;
+      line-height: 1.25;
+    }
+
+    header p {
+      margin: 0;
+      opacity: 0.92;
+      font-size: 0.95rem;
+    }
+
+    .badge-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 14px;
+    }
+
+    .badge {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.16);
+      border: 1px solid rgba(255, 255, 255, 0.25);
+      border-radius: 999px;
+      padding: 4px 12px;
+      font-size: 0.82rem;
+      color: #ffffff;
+    }
+
+    main {
+      padding: 28px;
+    }
+
+    h2 {
+      margin-top: 28px;
+      margin-bottom: 10px;
+      font-size: 1.25rem;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 6px;
+    }
+
+    h2:first-child {
+      margin-top: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 8px;
+    }
+
+    .highlight-box {
+      background: var(--primary-soft);
+      border-left: 4px solid var(--primary);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin: 16px 0;
+    }
+
+    a {
+      color: var(--primary);
+      word-break: break-word;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 12px 0 18px;
+      font-size: 0.94rem;
+    }
+
+    th, td {
+      text-align: left;
+      padding: 10px 12px;
+      border: 1px solid var(--border);
+      vertical-align: top;
+    }
+
+    th {
+      background: var(--primary-soft);
+      font-weight: 600;
+    }
+
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 18px 28px;
+      font-size: 0.88rem;
+      color: var(--muted);
+      text-align: center;
+    }
+
+    @media (max-width: 600px) {
+      header, main, footer {
+        padding: 20px 18px;
+      }
+      header h1 {
+        font-size: 1.5rem;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Privacy Policy</h1>
+      <p><strong>GPS Area Measure</strong> (GPS Area Calculator – Smart Land Measure)</p>
+      <div class="badge-row">
+        <span class="badge">Package: com.aistudio.gpslandmeasure.vkrnpt</span>
+        <span class="badge">Effective Date: December 16, 2026</span>
+      </div>
+    </header>
+
+    <main>
+      <p>
+        This Privacy Policy explains how <strong>GPS Area Measure</strong> ("the App", "we", "our", or "us")
+        collects, uses, stores, and shares information when you use our Android mobile application.
+        By installing or using the App, you agree to the practices described in this Privacy Policy.
+      </p>
+
+      <div class="highlight-box">
+        <strong>Summary:</strong> Your saved land measurements stay stored locally on your device.
+        Location data is used only in the foreground while you use GPS and mapping features. We use
+        Google Sign-In (Firebase Authentication) for account login and Google AdMob to serve ads.
+      </div>
+
+      <h2>1. Information We Collect and How We Use It</h2>
+      <ul>
+        <li>
+          <strong>Precise and Approximate Location (<code>ACCESS_FINE_LOCATION</code>, <code>ACCESS_COARSE_LOCATION</code>):</strong>
+          With your permission, the App accesses your device's GPS and network location strictly while
+          you are actively using the App in the foreground. Location data is used to show your live
+          coordinates, display GPS accuracy, center maps, record walking boundary points, calculate field
+          area and perimeter/distance, and show local weather or address labels. We do <strong>not</strong>
+          collect background location when the App is closed.
+        </li>
+        <li>
+          <strong>Google Account Information (Google Sign-In &amp; Firebase Authentication):</strong>
+          When you sign in with your Google (Gmail) account, Firebase Authentication receives your basic
+          profile identifiers (such as your name, email address, and Firebase User ID) to authenticate your
+          session and display your signed-in account inside Settings and the Dashboard.
+        </li>
+        <li>
+          <strong>Measurement Records &amp; Preferences (Local On-Device Storage):</strong>
+          Saved field measurements, polygon coordinates, field names, language selection, theme mode,
+          regional unit presets, and GPS accuracy filter preferences are stored locally on your device using
+          Android Room and DataStore.
+        </li>
+        <li>
+          <strong>Device Sensors (Compass):</strong>
+          The Compass feature reads your device's magnetometer and accelerometer locally on your device to
+          calculate heading and magnetic field strength. Sensor readings are never transmitted to any server.
+        </li>
+        <li>
+          <strong>Advertising &amp; Diagnostic Data (Google AdMob):</strong>
+          The App displays Banner, Interstitial, and Rewarded ads using Google AdMob. Google Mobile Ads SDK
+          may automatically collect device identifiers (such as the Android Advertising ID), IP address,
+          app usage and ad interaction events, and crash/performance diagnostics to deliver, cap, and measure ads.
+        </li>
+      </ul>
+
+      <h2>2. Permissions Used by the App</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Android Permission</th>
+            <th>Purpose</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><code>ACCESS_FINE_LOCATION</code> &amp; <code>ACCESS_COARSE_LOCATION</code></td>
+            <td>Live GPS tracking during field walk measurements, current location coordinates, and centering map views.</td>
+          </tr>
+          <tr>
+            <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+            <td>Google Sign-In authentication, loading map tiles and place search results, fetching local field weather, and loading Google AdMob ads.</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        You can grant or revoke location permissions at any time in your Android device Settings.
+        Manual map-tap measurement, saved records, unit conversion, and compass features continue to work
+        even without GPS tracking enabled.
+      </p>
+
+      <h2>3. Third-Party Services &amp; Data Sharing</h2>
+      <p>
+        We do not sell your personal data. The App relies on the following third-party services that
+        process specific data needed to provide their features:
+      </p>
+      <ul>
+        <li>
+          <strong>Google AdMob (Advertising):</strong> Used to load and display Banner, Interstitial, and
+          Rewarded ads. See Google's Privacy Policy:
+          <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a>
+          and How Google uses information from apps:
+          <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/partner-sites</a>.
+        </li>
+        <li>
+          <strong>Google Firebase Authentication &amp; Google Identity Services:</strong> Used to sign in
+          with your Google account. See Firebase Privacy and Security:
+          <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener noreferrer">https://firebase.google.com/support/privacy</a>.
+        </li>
+        <li>
+          <strong>OpenStreetMap &amp; Nominatim Geocoding:</strong> When you view standard map tiles,
+          search for a village/town/place, or request an address label for coordinates, map tile or
+          geocoding requests are sent to OpenStreetMap / Nominatim servers. See the OSMF Privacy Policy:
+          <a href="https://wiki.osmfoundation.org/wiki/Privacy_Policy" target="_blank" rel="noopener noreferrer">https://wiki.osmfoundation.org/wiki/Privacy_Policy</a>.
+        </li>
+        <li>
+          <strong>Map Satellite Tile Providers:</strong> When Satellite view is selected, tile requests
+          (zoom and tile coordinates only) are sent to load satellite imagery.
+        </li>
+        <li>
+          <strong>Open-Meteo Weather API:</strong> Receives only your approximate latitude and longitude
+          when fetching live field weather (temperature, humidity, and wind speed), without personal
+          account identifiers. See Open-Meteo Terms:
+          <a href="https://open-meteo.com/en/terms" target="_blank" rel="noopener noreferrer">https://open-meteo.com/en/terms</a>.
+        </li>
+      </ul>
+
+      <h2>4. Exported Reports &amp; User-Initiated Sharing</h2>
+      <p>
+        When you export a PDF report, save a CSV file, print, or share coordinates/reports, the App
+        creates the file locally using Android's Storage Access Framework or temporary app cache
+        (<code>FileProvider</code>) and shares it only with the app or destination you explicitly choose.
+      </p>
+
+      <h2>5. Data Retention, Controls &amp; Deletion</h2>
+      <ul>
+        <li>
+          <strong>Local Measurements &amp; Settings:</strong> Saved field measurements remain on your device
+          until you delete individual records inside the Saved screen, clear the App's storage in Android
+          Settings, or uninstall the App.
+        </li>
+        <li>
+          <strong>Sign Out &amp; Account Deletion:</strong> You can sign out of your Google account at any
+          time from the Dashboard account icon or inside the Settings screen. To request deletion of your
+          Firebase Authentication user record, please contact us at
+          <a href="mailto:sachinmaurya121sm@gmail.com">sachinmaurya121sm@gmail.com</a>
+          from your registered email address with the subject "Account Deletion Request — GPS Area Measure".
+        </li>
+        <li>
+          <strong>Ad Personalization Controls:</strong> You can limit ad tracking or reset your Advertising
+          ID anytime in your Android device's <em>Settings &gt; Google &gt; Ads</em> (or <em>Privacy &gt; Ads</em>).
+        </li>
+      </ul>
+
+      <h2>6. Children's Privacy</h2>
+      <p>
+        GPS Area Measure is a general utility application for land and field measurement and is not
+        directed to children under the age of 13 (or the minimum legal age in your country). We do not
+        knowingly collect personal information from children. If you believe a child has provided personal
+        information through the App, please contact us so we can promptly remove it.
+      </p>
+
+      <h2>7. Security</h2>
+      <p>
+        All network communications with authentication, geocoding, weather, map, and advertising
+        providers use encrypted HTTPS connections. While no digital system can guarantee absolute security,
+        we follow standard Android security practices and minimize data collection to what is necessary for
+        App functionality.
+      </p>
+
+      <h2>8. Changes to This Privacy Policy</h2>
+      <p>
+        We may update this Privacy Policy from time to time to reflect app updates, legal requirements,
+        or third-party SDK changes. Any updates will be posted on this page with an updated effective date.
+      </p>
+
+      <h2>9. Contact Us</h2>
+      <p>
+        If you have any questions, privacy concerns, or data deletion requests regarding
+        <strong>GPS Area Measure</strong>, please contact the developer at:
+      </p>
+      <p>
+        <strong>Email:</strong>
+        <a href="mailto:sachinmaurya121sm@gmail.com">sachinmaurya121sm@gmail.com</a>
+      </p>
+    </main>
+
+    <footer>
+      &copy; 2026 GPS Area Measure. All rights reserved.
+    </footer>
+  </div>
+</body>
+</html>
